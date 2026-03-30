@@ -1,0 +1,656 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F52A6D60033A4B15B5FEC58A /* BowArrowGameApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50C4C7F4BA0642679ED201F0 /* BowArrowGameApp.swift */; };
+		DF313D5DFCA74272881A8A7D /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF3B710CC79A47AC850E700F /* ContentView.swift */; };
+		99CEE434B79743758843DDDD /* GameViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A862F9D84DA4AA1801DE475 /* GameViewModel.swift */; };
+		D71F69809B2D4C0182E29B92 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ED2E438682D4A90A202F96E /* Models.swift */; };
+		B4BFFA2DB73C4647B7C1F89D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1553AD8513184AA9BBEA8F0B /* Assets.xcassets */; };
+		261AAB7CAD324C30BEC06B5E /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6578B38F6D54214B71F7E79 /* SettingsViewModel.swift */; };
+		6A8B68B751D545AE9FE47698 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAA3B91D1F04C06B4431AEB /* HomeView.swift */; };
+		F7DAE9C1006C44CAB99B9F31 /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D93A38F388574AE1B6C0CED6 /* GameView.swift */; };
+		3FA58F241EF3458085C9A8FC /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1C0DB9FD2CE48C980CEA8F0 /* SettingsView.swift */; };
+		5F8761848ABF453280444229 /* GameComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FB5ACADE2DB4091BC5940C3 /* GameComponents.swift */; };
+		4B1C8440C4944782B5D3EA10 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 22332B166397412FA3E4C001 /* Localizable.strings */; };
+		0B0ABD40E1374A38A9CDE8B9 /* LeaderboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 886BDBA6C67D484BADD186CF /* LeaderboardView.swift */; };
+		0D23BA4219BF4D6981D3A1B5 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 035E709314834C69AC564D8B /* Localizable.strings */; };
+		49185E0BBB4D412DA53BD3AC /* SnapshotTesting in Frameworks */ = {isa = PBXBuildFile; productRef = 72BD92C197624DC0B2F5642C /* SnapshotTesting */; };
+		BC52AF5A535F43989438F4E9 /* LeaderboardSnapshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7268D34BB874E17903BFF32 /* LeaderboardSnapshotTests.swift */; };
+		1C82668F59544620BA46129F /* AudioManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3301BEC001B24CD5918AE57B /* AudioManager.swift */; };
+		F392585AC3E74C028A9DDEB3 /* Burst_audio.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 1C3FD84095C2409AA5735BF8 /* Burst_audio.mp3 */; };
+		E2987DCB75EA460493A362D8 /* AvatarSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F36FE742172495CBC5465BB /* AvatarSelectionView.swift */; };
+		3B54992FB58E4F45AC057C66 /* BowArrowGameTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB82100D2F934B519710E347 /* BowArrowGameTests.swift */; };
+		84297214F8254585A7A6A94E /* BowArrowGameUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDA8770FB53B49BB802665C2 /* BowArrowGameUITests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		01470EEFB7F64F4C812748A7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 34DF80377F4F45329A729BFD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 034C3AE6C69C4F82B2CDBB5F;
+			remoteInfo = BowArrowGame;
+		};
+		D7DF6614D8294BF4AA381D69 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 34DF80377F4F45329A729BFD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 034C3AE6C69C4F82B2CDBB5F;
+			remoteInfo = BowArrowGame;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		2ED49D0BB2BB44F2A521FF18 /* BowArrowGame.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BowArrowGame.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		50C4C7F4BA0642679ED201F0 /* BowArrowGameApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BowArrowGameApp.swift; sourceTree = "<group>"; };
+		AF3B710CC79A47AC850E700F /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		2A862F9D84DA4AA1801DE475 /* GameViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewModel.swift; sourceTree = "<group>"; };
+		4ED2E438682D4A90A202F96E /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		F6578B38F6D54214B71F7E79 /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
+		4CAA3B91D1F04C06B4431AEB /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		D93A38F388574AE1B6C0CED6 /* GameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameView.swift; sourceTree = "<group>"; };
+		D1C0DB9FD2CE48C980CEA8F0 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		6FB5ACADE2DB4091BC5940C3 /* GameComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameComponents.swift; sourceTree = "<group>"; };
+		22332B166397412FA3E4C001 /* Localizable.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		886BDBA6C67D484BADD186CF /* LeaderboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeaderboardView.swift; sourceTree = "<group>"; };
+		035E709314834C69AC564D8B /* Localizable.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; path = es.lproj/Localizable.strings; sourceTree = "<group>"; };
+		3301BEC001B24CD5918AE57B /* AudioManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioManager.swift; sourceTree = "<group>"; };
+		1C3FD84095C2409AA5735BF8 /* Burst_audio.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = Burst_audio.mp3; sourceTree = "<group>"; };
+		9F36FE742172495CBC5465BB /* AvatarSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AvatarSelectionView.swift; sourceTree = "<group>"; };
+		FB82100D2F934B519710E347 /* BowArrowGameTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BowArrowGameTests.swift; sourceTree = "<group>"; };
+		B7268D34BB874E17903BFF32 /* LeaderboardSnapshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeaderboardSnapshotTests.swift; sourceTree = "<group>"; };
+		BDA8770FB53B49BB802665C2 /* BowArrowGameUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BowArrowGameUITests.swift; sourceTree = "<group>"; };
+		C4073CAFAABD460C8DF9BCBF /* BowArrowGameTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BowArrowGameTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2950DF5B542C438E92977E47 /* BowArrowGameUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BowArrowGameUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1553AD8513184AA9BBEA8F0B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		95C293BEF7114095B2734A0D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		86B1BFA9AE4B413CBC30EBB4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		799A6266D041404BA84BD9F6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				49185E0BBB4D412DA53BD3AC /* SnapshotTesting in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C21AA6B506194D498E671041 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		77415B3BC19347CE9045746A = {
+			isa = PBXGroup;
+			children = (
+				767C0E293E8C4FDA8D189C7F /* BowArrowGame */,
+				0773874C7C6B4F2780C7DB50 /* BowArrowGameTests */,
+				0646A2D2B8F246D38921496B /* BowArrowGameUITests */,
+				ED9EFE4FA48C4943B2EFC0BA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		767C0E293E8C4FDA8D189C7F /* BowArrowGame */ = {
+			isa = PBXGroup;
+			children = (
+				0C73D35F97584C968CEBB76C /* App */,
+				D98CD3FABBDB43B193D6C373 /* Models */,
+				04A0A30FE81545E1A2D7671B /* ViewModels */,
+				C48A757175714301B5DCFC8F /* Views */,
+				F3270D070C214A7CAEC0E62C /* Resources */,
+			);
+			path = BowArrowGame;
+			sourceTree = "<group>";
+		};
+		0C73D35F97584C968CEBB76C /* App */ = {
+			isa = PBXGroup;
+			children = (
+				50C4C7F4BA0642679ED201F0 /* BowArrowGameApp.swift */,
+			);
+			name = App;
+			path = App;
+			sourceTree = "<group>";
+		};
+		D98CD3FABBDB43B193D6C373 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				4ED2E438682D4A90A202F96E /* Models.swift */,
+			);
+			name = Models;
+			path = Models;
+			sourceTree = "<group>";
+		};
+		04A0A30FE81545E1A2D7671B /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				2A862F9D84DA4AA1801DE475 /* GameViewModel.swift */,
+				3301BEC001B24CD5918AE57B /* AudioManager.swift */,
+				F6578B38F6D54214B71F7E79 /* SettingsViewModel.swift */,
+			);
+			name = ViewModels;
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		C48A757175714301B5DCFC8F /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AF3B710CC79A47AC850E700F /* ContentView.swift */,
+				4CAA3B91D1F04C06B4431AEB /* HomeView.swift */,
+				D93A38F388574AE1B6C0CED6 /* GameView.swift */,
+				886BDBA6C67D484BADD186CF /* LeaderboardView.swift */,
+				9F36FE742172495CBC5465BB /* AvatarSelectionView.swift */,
+				D1C0DB9FD2CE48C980CEA8F0 /* SettingsView.swift */,
+				8E1993AD0F414967B36F8ECF /* Components */,
+			);
+			name = Views;
+			path = Views;
+			sourceTree = "<group>";
+		};
+		8E1993AD0F414967B36F8ECF /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				6FB5ACADE2DB4091BC5940C3 /* GameComponents.swift */,
+			);
+			name = Components;
+			path = Components;
+			sourceTree = "<group>";
+		};
+		F3270D070C214A7CAEC0E62C /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				1553AD8513184AA9BBEA8F0B /* Assets.xcassets */,
+				49C8795876B246A3BFAA3023 /* Audio */,
+				343969C461C84DC0997492DC /* Localization */,
+				95C293BEF7114095B2734A0D /* Info.plist */,
+			);
+			name = Resources;
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		49C8795876B246A3BFAA3023 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				1C3FD84095C2409AA5735BF8 /* Burst_audio.mp3 */,
+			);
+			name = Audio;
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		343969C461C84DC0997492DC /* Localization */ = {
+			isa = PBXGroup;
+			children = (
+				22332B166397412FA3E4C001 /* Localizable.strings */,
+				035E709314834C69AC564D8B /* Localizable.strings */,
+			);
+			name = Localization;
+			path = Localization;
+			sourceTree = "<group>";
+		};
+		0773874C7C6B4F2780C7DB50 /* BowArrowGameTests */ = {
+			isa = PBXGroup;
+			children = (
+				FB82100D2F934B519710E347 /* BowArrowGameTests.swift */,
+				B7268D34BB874E17903BFF32 /* LeaderboardSnapshotTests.swift */,
+			);
+			path = BowArrowGameTests;
+			sourceTree = "<group>";
+		};
+		0646A2D2B8F246D38921496B /* BowArrowGameUITests */ = {
+			isa = PBXGroup;
+			children = (
+				BDA8770FB53B49BB802665C2 /* BowArrowGameUITests.swift */,
+			);
+			path = BowArrowGameUITests;
+			sourceTree = "<group>";
+		};
+		ED9EFE4FA48C4943B2EFC0BA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2ED49D0BB2BB44F2A521FF18 /* BowArrowGame.app */,
+				C4073CAFAABD460C8DF9BCBF /* BowArrowGameTests.xctest */,
+				2950DF5B542C438E92977E47 /* BowArrowGameUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		034C3AE6C69C4F82B2CDBB5F /* BowArrowGame */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E39F4B192E36484FBF68B45E /* Build configuration list for PBXNativeTarget "BowArrowGame" */;
+			buildPhases = (
+				4018FEB6657D480A8C40F39F /* Sources */,
+				78AE5BE58FC44E18B50DB741 /* Resources */,
+				86B1BFA9AE4B413CBC30EBB4 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BowArrowGame;
+			packageProductDependencies = (
+			);
+			productName = BowArrowGame;
+			productReference = 2ED49D0BB2BB44F2A521FF18 /* BowArrowGame.app */;
+			productType = "com.apple.product-type.application";
+		};
+		270E160C75DB4FEAA48D7FF8 /* BowArrowGameTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 70BD182568AE410FBD9999D1 /* Build configuration list for PBXNativeTarget "BowArrowGameTests" */;
+			buildPhases = (
+				4D76B0552858405FBCADEA92 /* Sources */,
+				2F38AD1591EB40E8BCED0152 /* Resources */,
+				799A6266D041404BA84BD9F6 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				03C065FEDF8F443A8BE29469 /* PBXTargetDependency */,
+			);
+			name = BowArrowGameTests;
+			packageProductDependencies = (
+				72BD92C197624DC0B2F5642C /* SnapshotTesting */,
+			);
+			productName = BowArrowGameTests;
+			productReference = C4073CAFAABD460C8DF9BCBF /* BowArrowGameTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		EDB15C6F0A4D421E89571196 /* BowArrowGameUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 19AB33F7678949CBA6389D79 /* Build configuration list for PBXNativeTarget "BowArrowGameUITests" */;
+			buildPhases = (
+				2297B0D8842943CEB21E7BC1 /* Sources */,
+				1FCA30A25A4D441490115615 /* Resources */,
+				C21AA6B506194D498E671041 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				45FAEBE8E83244E5A6379CC6 /* PBXTargetDependency */,
+			);
+			name = BowArrowGameUITests;
+			productName = BowArrowGameUITests;
+			productReference = 2950DF5B542C438E92977E47 /* BowArrowGameUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		34DF80377F4F45329A729BFD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					034C3AE6C69C4F82B2CDBB5F = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					270E160C75DB4FEAA48D7FF8 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					EDB15C6F0A4D421E89571196 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 34543B426AAE4A25882C2B8B /* Build configuration list for PBXProject "BowArrowGame" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				es,
+				Base,
+			);
+			mainGroup = 77415B3BC19347CE9045746A;
+			packageReferences = (
+				5225A1F7081D43F381DA6F29 /* XCRemoteSwiftPackageReference */,
+			);
+			productRefGroup = ED9EFE4FA48C4943B2EFC0BA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				034C3AE6C69C4F82B2CDBB5F /* BowArrowGame */,
+				270E160C75DB4FEAA48D7FF8 /* BowArrowGameTests */,
+				EDB15C6F0A4D421E89571196 /* BowArrowGameUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		78AE5BE58FC44E18B50DB741 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B4BFFA2DB73C4647B7C1F89D /* Assets.xcassets in Resources */,
+				4B1C8440C4944782B5D3EA10 /* Localizable.strings in Resources */,
+				0D23BA4219BF4D6981D3A1B5 /* Localizable.strings in Resources */,
+				F392585AC3E74C028A9DDEB3 /* Burst_audio.mp3 in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2F38AD1591EB40E8BCED0152 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1FCA30A25A4D441490115615 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		03C065FEDF8F443A8BE29469 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 034C3AE6C69C4F82B2CDBB5F /* BowArrowGame */;
+			targetProxy = 01470EEFB7F64F4C812748A7 /* PBXContainerItemProxy */;
+		};
+		45FAEBE8E83244E5A6379CC6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 034C3AE6C69C4F82B2CDBB5F /* BowArrowGame */;
+			targetProxy = D7DF6614D8294BF4AA381D69 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4018FEB6657D480A8C40F39F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F52A6D60033A4B15B5FEC58A /* BowArrowGameApp.swift in Sources */,
+				DF313D5DFCA74272881A8A7D /* ContentView.swift in Sources */,
+				99CEE434B79743758843DDDD /* GameViewModel.swift in Sources */,
+				D71F69809B2D4C0182E29B92 /* Models.swift in Sources */,
+				261AAB7CAD324C30BEC06B5E /* SettingsViewModel.swift in Sources */,
+				6A8B68B751D545AE9FE47698 /* HomeView.swift in Sources */,
+				F7DAE9C1006C44CAB99B9F31 /* GameView.swift in Sources */,
+				0B0ABD40E1374A38A9CDE8B9 /* LeaderboardView.swift in Sources */,
+				3FA58F241EF3458085C9A8FC /* SettingsView.swift in Sources */,
+				5F8761848ABF453280444229 /* GameComponents.swift in Sources */,
+				1C82668F59544620BA46129F /* AudioManager.swift in Sources */,
+				E2987DCB75EA460493A362D8 /* AvatarSelectionView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4D76B0552858405FBCADEA92 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3B54992FB58E4F45AC057C66 /* BowArrowGameTests.swift in Sources */,
+				BC52AF5A535F43989438F4E9 /* LeaderboardSnapshotTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2297B0D8842943CEB21E7BC1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84297214F8254585A7A6A94E /* BowArrowGameUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		3DF47CFF69B54169BA4A1C93 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BowArrowGame/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.BowArrowGame";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		982A941B25E14A3399DD6188 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BowArrowGame/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.BowArrowGame";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C64D350FB78B443F89A21A0C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BowArrowGame/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.BowArrowGame";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		0CB8F4FD903A4528A9827B60 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BowArrowGame/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.BowArrowGame";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		0AB7E59DD1474ABF862341FE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.BowArrowGameTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BowArrowGame.app/BowArrowGame";
+			};
+			name = Debug;
+		};
+		07313137BEFA41F0A270B471 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.BowArrowGameTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BowArrowGame.app/BowArrowGame";
+			};
+			name = Release;
+		};
+		90042F8ECF654EFCA84B1D6A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.BowArrowGameUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = BowArrowGame;
+			};
+			name = Debug;
+		};
+		7305EF59219F4B35A6100DB0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.BowArrowGameUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = BowArrowGame;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		34543B426AAE4A25882C2B8B /* Build configuration list for PBXProject "BowArrowGame" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3DF47CFF69B54169BA4A1C93 /* Debug */,
+				982A941B25E14A3399DD6188 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E39F4B192E36484FBF68B45E /* Build configuration list for PBXNativeTarget "BowArrowGame" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C64D350FB78B443F89A21A0C /* Debug */,
+				0CB8F4FD903A4528A9827B60 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		70BD182568AE410FBD9999D1 /* Build configuration list for PBXNativeTarget "BowArrowGameTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0AB7E59DD1474ABF862341FE /* Debug */,
+				07313137BEFA41F0A270B471 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		19AB33F7678949CBA6389D79 /* Build configuration list for PBXNativeTarget "BowArrowGameUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				90042F8ECF654EFCA84B1D6A /* Debug */,
+				7305EF59219F4B35A6100DB0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		5225A1F7081D43F381DA6F29 /* XCRemoteSwiftPackageReference */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/pointfreeco/swift-snapshot-testing";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.17.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		72BD92C197624DC0B2F5642C /* SnapshotTesting */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5225A1F7081D43F381DA6F29 /* XCRemoteSwiftPackageReference */;
+			productName = SnapshotTesting;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 34DF80377F4F45329A729BFD /* Project object */;
+}
